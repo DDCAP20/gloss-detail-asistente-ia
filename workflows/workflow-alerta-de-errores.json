@@ -1,0 +1,70 @@
+{
+  "name": "Alerta de errores - Gloss Detail",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "b6f4bea8-5acf-4ec7-a96d-cdd3409cf858",
+      "name": "Error Trigger"
+    },
+    {
+      "parameters": {
+        "sendTo": "santimonjo09@gmail.com",
+        "subject": "⚠️ Falló el asistente de Gloss Detail",
+        "emailType": "text",
+        "message": "=El workflow \"{{ $json.workflow.name }}\" tuvo un error.\n- Nodo que falló: {{ $json.execution.lastNodeExecuted }}\n- Error: {{ $json.execution.error.message }}\n- Ver la ejecución: {{ $json.execution.url }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "08b78a86-b9a4-406f-93d2-db560d558bdf",
+      "name": "Avisar error",
+      "webhookId": "6cbe5fca-e667-44ed-a930-fb6d74fdcf42",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "E5rETRVvM1vW57tP",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Avisar error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "2f4e7091-81b4-4082-bf97-cc60b5679e94",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "e60329641a10cb47a758c20793321784af5d182fe5c99f8b24f9d4490878fe55"
+  },
+  "nodeGroups": [],
+  "id": "bZGaHopwj4A0YVEw",
+  "tags": []
+}
