@@ -838,7 +838,7 @@
       "typeVersion": 3.5,
       "position": [
         2160,
-        704
+        736
       ],
       "id": "94cfdee8-2232-404b-81a9-8714427e9664",
       "name": "Respuesta derivada"
@@ -861,7 +861,7 @@
       "typeVersion": 3.5,
       "position": [
         2144,
-        880
+        896
       ],
       "id": "fc4ca366-c5bf-4714-9379-f1636b5b2d9c",
       "name": "Pedir datos"
@@ -1265,6 +1265,13 @@
             "type": "main",
             "index": 0
           }
+        ],
+        [
+          {
+            "node": "Respuesta de respaldo",
+            "type": "main",
+            "index": 0
+          }
         ]
       ]
     }
@@ -1278,7 +1285,7 @@
     "errorWorkflow": "bZGaHopwj4A0YVEw",
     "callerPolicy": "workflowsFromSameOwner"
   },
-  "versionId": "eeb3f63f-2bab-433c-8461-64bb06f195a0",
+  "versionId": "b1773b6f-1ec3-441e-a26e-d55d5002d19e",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "e60329641a10cb47a758c20793321784af5d182fe5c99f8b24f9d4490878fe55"
